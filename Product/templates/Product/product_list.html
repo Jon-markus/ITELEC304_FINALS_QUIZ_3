@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product List</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1{
+            text-align: center;
+            color: #333;
+        }
+
+        ul{
+            list-style: none;
+            padding: 0;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        li{
+            background: white;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            font-size: 18px;
+            color: #444;
+            transition: 0.3s;
+        }
+
+        .price{
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Online Product Display System</h1>
+
+    <ul>
+    {% for product in products %}
+        <li>
+            {{ product.name }} -
+            <span class="price">
+                &#8369; {{ product.price }}
+            </span>
+        </li>
+    {% endfor %}
+    </ul>
+
+</body>
+</html>
